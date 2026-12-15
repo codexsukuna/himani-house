@@ -1,0 +1,24 @@
+HOUSE OF HIMANI — SEO SETUP
+
+Included in this update
+- Search-focused title, meta description, robots directives and social sharing metadata.
+- Structured data for the organisation, website, featured product and visible FAQs.
+- Helpful on-page copy for House of Himani, Laddu Gopal dress/poshak, Bal Gopal clothes, Kanha ji and crochet searches.
+- Descriptive image alternative text, semantic headings, internal section links and a simple robots.txt.
+
+IMPORTANT BEFORE PUBLISHING
+1. Replace the current website URL everywhere a canonical URL or sitemap URL is needed once you have your final custom domain. A canonical URL is intentionally not guessed.
+2. Add a sitemap.xml containing the final absolute HTTPS URL (for example, https://YOUR-DOMAIN.example/). Submit it in Google Search Console.
+3. Verify the site in Google Search Console and Bing Webmaster Tools, then request indexing for the home page. Indexing and ranking are controlled by search engines and are not guaranteed.
+4. Add accurate contact details, social profile links, service area, ordering method and real product photos only after the owner confirms them. Never publish invented address, phone number, prices, reviews, delivery promises or stock claims.
+5. Keep the product information current. If more products are added, give each product its own useful page, unique title, description and original photographs.
+6. Share the website from real social profiles and ask genuine customers for honest reviews on appropriate platforms. Do not buy links or fake reviews.
+
+SEO NOTE
+A 10,000-word block of repetitive keywords is not a reliable ranking strategy and can make a page harder to use. This version uses concise, relevant copy and FAQs instead. Add genuinely useful articles over time (size guidance, yarn/care information, festival styling and product updates) only when the business can verify the details.
+
+TECHNICAL CHECK
+- Ensure HTTPS works and the website is publicly accessible.
+- Keep index.html, style.css, script.js and robots.txt in the same deployed folder.
+- Test mobile layout, page speed, broken links and structured data after deployment.
+- Set a canonical URL and publish sitemap.xml after the final domain is known.
